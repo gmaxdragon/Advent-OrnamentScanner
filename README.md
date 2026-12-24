@@ -1,2 +1,12 @@
 # Advent-OrnamentScanner
 I was in a really big rush while making this so don't mind the face of the snowman lol. Also, there are a ton of silkscreen warnings and those are there purposely because I want the silkscreen to be cut. This is a ornament I made that also functions as a business card scanner so I took both projects and shoved them both on one pcb which is sick. I didn't know who to make the business card for so I made it for Santa, despite him being fictional in order to stay in the holiday spirit and it's a snowman and the hat is scannable. I think it looks pretty cool and I was able to work on it for a while and I tried to make the tie with parts and stuff but it didn't come out looking too good. All in all, it works electrically but it looks a bit funny. I'm really sad that Advent is ending though. <img width="647" height="947" alt="ornament3d" src="https://github.com/user-attachments/assets/751ca23a-0e61-40d5-a4d9-00c31f5e4574" /> <img width="465" height="672" alt="Screenshot 2026-12-24 085338" src="https://github.com/user-attachments/assets/58620aac-045d-43a4-a6e3-f18ebfb715f1" />
+
+## Day 10 build and cost
+
+This combines Day 3 (NFC business card) and Day 6 (illuminated ornament). Open ornament2.kicad_pro in KiCad 10. The hat contains a passive NFC tag that a phone can read once programmed. The LED chaser uses a separate 5 V supply.
+
+- **Electronics for one ornament: $9.19 USD.** [bom.csv](bom.csv) lists DigiKey pricing examples for all 22 components, using the ten-piece price for D1 through D10. The NFC antenna is etched into the PCB. RV1 was listed on backorder. Verify availability and fit before ordering.
+- **PCB estimate: $202.23 for three bare boards** using [OSH Park's two-layer prototype rate](https://docs.oshpark.com/services/two-layer/) of $5 per square inch for three copies. The 119.99 × 217.47 mm bounding box is about 40.45 square inches. This is a published-rate estimate, not a checkout quote.
+- **Estimated cost per ornament: $76.60** if all three boards are used. Buying the three-board minimum and parts for just one costs about $211.42 before tax, shipping, assembly and external power.
+
+KiCad checks found no electrical rule errors or unrouted pads. The board still has silkscreen warnings. Hardware and NFC read range have not been bench verified. AI assisted with debugging a redundant via at U2 pin 10 and preparing the submission files.
